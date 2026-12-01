@@ -1,1 +1,0 @@
-../../../source/how-to-use-diataxis.rst
